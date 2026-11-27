@@ -11,7 +11,7 @@ public class Journal
         _entries.Add(newEntry);
     }
 
-    public void DisplayAll()
+    public void DisplayAll() 
     {
         foreach (Entry entry in _entries)
         {
