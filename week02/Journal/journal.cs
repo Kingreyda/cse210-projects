@@ -39,7 +39,7 @@ public class Journal
         {
             string[] parts = line.Split("~|~");
 
-            Entry loadedEntry = new Entry();
+            Entry loadedEntry = new Entry();  
             loadedEntry._date = parts[0];
             loadedEntry._promptText = parts[1];
             loadedEntry._entryText = parts[2];
